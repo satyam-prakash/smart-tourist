@@ -1,0 +1,26 @@
+# Dependencies & builds
+node_modules/
+dist/
+build/
+.vite/
+
+# Environment & secrets
+.env
+.env.local
+services/api/.env
+contracts/.env
+apps/tourist-app/.env
+apps/authority-web/.env
+
+# Hardhat artifacts & cache
+contracts/cache/
+contracts/artifacts/
+contracts/typechain-types/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+.agents/
+capstone_research.md
+
